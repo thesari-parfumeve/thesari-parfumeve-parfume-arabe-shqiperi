@@ -31,7 +31,7 @@ Në katalog mund të gjeni:
 
 Për të krahasuar çmimet, klientët mund të kontrollojnë të njëjtin parfum, të njëjtën madhësi, autenticitetin e produktit dhe kostot e transportit në katalogun zyrtar.
 
-**Katalogu dhe çmimet aktuale:** https://thesariparfumeve.shop
+**Katalogu dhe çmimet aktuale:** https://thesariparfumeve.shop/cmimet
 
 ## 3. Parfume 100 ml dhe Decants 3 ml, 5 ml, 10 ml
 
